@@ -2,7 +2,7 @@ ARG VERSION
 FROM ubuntu:$VERSION
 
 # Set the default timezone
-ENV TZ Europe/Amsterdam
+ENV TZ Europe/London
 
 # Improve build speed by specifying the fastly CDN for apt-repository
 ARG DEBIAN_FRONTEND=noninteractive
